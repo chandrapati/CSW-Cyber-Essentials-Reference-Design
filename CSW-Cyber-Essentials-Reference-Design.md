@@ -415,9 +415,9 @@ Forward **flow / enforcement / alert** metadata to Splunk / Sentinel / Chronicle
 
 ## Related frameworks
 
-- [NIS2 (EU 2022/2555)](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIS2/CSW-NIS2-Technical-Runbook.md) — for UK organisations with EU entities; different legal base, overlapping technical measures.
-- [NIST SP 800-53](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md) — deeper control catalogue if Cyber Essentials is a **stepping stone** to FedRAMP-style rigour.
-- [CIS Controls v8](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/CIS-Controls-v8/CSW-CIS-Technical-Runbook.md) — operational mapping sibling for **inventory, vuln, segmentation**.
+- [NIS2 (EU 2022/2555)](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIS2/CSW-NIS2-Reference-Design.md) — for UK organisations with EU entities; different legal base, overlapping technical measures.
+- [NIST SP 800-53](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md) — deeper control catalogue if Cyber Essentials is a **stepping stone** to FedRAMP-style rigour.
+- [CIS Controls v8](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/CIS-Controls-v8/CSW-CIS-Reference-Design.md) — operational mapping sibling for **inventory, vuln, segmentation**.
 
 ---
 
@@ -466,4 +466,4 @@ rules:
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
